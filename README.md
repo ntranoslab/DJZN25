@@ -1,3 +1,3 @@
-This repository contains the code for reproducing the results in the manuscript VESM: Compressing the collective knowledge of ESM into a single protein language model by Tuan Dinh, Seon-Kyeong Jang, Noah Zaitlen and Vasilis Ntranos, 2025. The data required to reproduce all figures are available [here](https://drive.google.com/file/d/19Ti7go8pcXCgMUxbo8ued6pOZ3kD67si/view?usp=drive_link). 
+This repository contains the code for reproducing the results in the manuscript **VESM: Compressing the collective knowledge of ESM into a single protein language model** by *Tuan Dinh, Seon-Kyeong Jang, Noah Zaitlen and Vasilis Ntranos*, 2025. The data required to reproduce all figures are available [here](https://drive.google.com/file/d/19Ti7go8pcXCgMUxbo8ued6pOZ3kD67si/view?usp=drive_link). 
 
 Please also see the VESM GitHub repo: https://github.com/ntranoslab/vesm
